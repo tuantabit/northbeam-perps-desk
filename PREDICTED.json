@@ -1,0 +1,38 @@
+{
+  "handle": "northbeam-perps-desk",
+  "order": {
+    "accepted_at": "2026-12-31T17:58:35.996618Z",
+    "agent_id": "agt_ajs66ynelxuicakpbg5krbjv7m",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:7no7erw6xz6gobj3a4uyjegprvq4lvuscvc5tpa6",
+    "event_seq": 10106611,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_oeyzoqev3rlkzcwx7h4xpvbpee",
+    "limit_price": "5000",
+    "order_class": "simple",
+    "qty": "0.001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-PERP.HYPERLIQUID",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-31T17:58:35.996618Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ajs66ynelxuicakpbg5krbjv7m",
+    "body_hash": "7afc44326ffd455b4135f83b8e2fd1767bc07489449df382828dececdc676d0b",
+    "client_order_id": "mf1:7no7erw6xz6gobj3a4uyjegprvq4lvuscvc5tpa6",
+    "commitment": "cb90b62858b586a511ad9cfe4129d63d7092cc27ba8ce26ef2a51ba9aba5511b",
+    "event_seq": 10106611,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_oeyzoqev3rlkzcwx7h4xpvbpee",
+    "seq": 1,
+    "server_time": "2026-12-31T17:58:35.996618Z",
+    "signature": "+NjYDjt99cfBObW5csCdHLQS7SAlhLR4eFZS/L97HjcwMLquppWGXrbVsAYxmTo/GvBZHGddlfX6QOLZz32RDg==",
+    "version": 1
+  }
+}

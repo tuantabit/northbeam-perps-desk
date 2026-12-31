@@ -1,0 +1,6 @@
+book.json
+book.json.write
+journal.log
+launchd-out.log
+launchd-err.log
+__pycache__/
