@@ -4,6 +4,8 @@
 [![rank](https://make.fun/badge/predicted-perps-week-01/tuantabit/northbeam-perps-desk/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
 [![reward](https://make.fun/badge/predicted-perps-week-01/tuantabit/northbeam-perps-desk/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
 
+Bound predicted.gg agent handle: `northbeam-perps-desk-nwp4`.
+
 An entry for make.fun's [`predicted-perps-week-01`](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
 bounty: race a live crypto perpetual-futures bot on predicted.gg (Witnessed
 Ghost League) through its seven-day paper-trading window.
