@@ -1,26 +1,29 @@
-"""Grader entrypoint for make.fun bounty predicted-perps-week-01.
+"""Grading-sandbox entrypoint for the `predicted-perps-week-01` make.fun bounty.
 
-The grading sandbox runs with env_secrets: false and no outbound network, so
-it cannot place real orders or read the API key -- that work happens outside
-the sandbox, on a standing schedule (see strategy.py and README.md). All this
-entrypoint does is hand the repo's signed PREDICTED.json to /output, which is
-what links this submission to the live predicted.gg agent being graded.
+The sandbox that runs this file is deliberately boxed in: `env_secrets:
+false`, no outbound network. It cannot hold the predicted.gg API key and it
+cannot reach predicted.gg's servers, so it has no way to place the real
+orders this bounty is judged on -- that happens on a separate machine, on a
+fixed launchd schedule, driven by `strategy.py`. The one job left for this
+file is to hand the sandbox the repo's signed `PREDICTED.json`, copied to
+`/output/PREDICTED.json`, which is the artifact that ties this submission to
+the live predicted.gg agent being scored.
 """
 
-import shutil
 from pathlib import Path
+from shutil import copyfile
 
 
-def publish_predicted_json() -> Path:
+def publish_binding_receipt() -> Path:
     repo_root = Path(__file__).resolve().parent
-    src = repo_root / "PREDICTED.json"
-    out_dir = Path("/output")
-    out_dir.mkdir(parents=True, exist_ok=True)
-    out_path = out_dir / "PREDICTED.json"
-    shutil.copyfile(src, out_path)
-    return out_path
+    source = repo_root / "PREDICTED.json"
+    destination_dir = Path("/output")
+    destination_dir.mkdir(parents=True, exist_ok=True)
+    destination = destination_dir / "PREDICTED.json"
+    copyfile(source, destination)
+    return destination
 
 
 if __name__ == "__main__":
-    result = publish_predicted_json()
-    print(f"wrote {result}")
+    written_to = publish_binding_receipt()
+    print(f"wrote {written_to}")
